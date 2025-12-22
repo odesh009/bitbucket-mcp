@@ -1,4 +1,4 @@
-"""Main MCP server implementation for Bitbucket."""
+"""Main MCP server implementation for Bitbucket.""" 
 
 import os
 import sys
